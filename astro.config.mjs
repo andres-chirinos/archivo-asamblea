@@ -1,7 +1,8 @@
 import { defineConfig } from "astro/config";
 
-const site = process.env.SITE_URL || undefined;
-const base = process.env.BASE_PATH || "/";
+const isCI = process.env.GITHUB_ACTIONS === "true";
+const site = process.env.SITE_URL || (isCI ? "https://andres-chirinos.github.io" : undefined);
+const base = process.env.BASE_PATH || (isCI ? "/archivo-asamblea" : "/");
 
 export default defineConfig({
   output: "static",
