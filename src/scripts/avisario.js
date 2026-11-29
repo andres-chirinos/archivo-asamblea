@@ -720,8 +720,11 @@ function bindEvents() {
 
 async function init() {
   bindEvents();
+  const rawBase = import.meta.env.BASE_URL || "/";
+  const baseUrl = rawBase.endsWith("/") ? rawBase : `${rawBase}/`;
+  const catalogUrl = `${baseUrl}catalog.json`;
   try {
-    const resp = await fetch("./catalog.json");
+    const resp = await fetch(catalogUrl);
     if (!resp.ok) {
       throw new Error(`HTTP ${resp.status}`);
     }
@@ -739,7 +742,7 @@ async function init() {
     renderViewers();
   } catch (err) {
     els.filterCount.textContent = "Error cargando índice";
-    els.sidebarList.innerHTML = `<div class="empty-list">No se pudo cargar ./catalog.json (${esc(err.message)}).</div>`;
+    els.sidebarList.innerHTML = `<div class="empty-list">No se pudo cargar ${esc(catalogUrl)} (${esc(err.message)}).</div>`;
   }
 }
 
