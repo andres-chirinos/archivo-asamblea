@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-13T04:38:22Z",
+  "concept_id": "classifications/periodicos_bolivia",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 1977,
+        "profiled_at": "2026-12-13T04:38:22Z",
+        "row_count": 19
+      },
+      "target_ref": "classifications/periodicos_bolivia.csv",
+      "target_sha256": "9a676f42f60adee70a487ad79a7af8865a17c97d8f7e952de0f37d6999cec196"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

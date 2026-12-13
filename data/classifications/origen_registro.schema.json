@@ -1,0 +1,58 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "code",
+      "type": "string",
+      "description": "Código controlado del origen del registro en la columna Origen.",
+      "constraints": {
+        "required": true,
+        "unique": true,
+        "enum": [
+          "hemeroteca",
+          "wayback"
+        ]
+      }
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": "Nombre legible de la fuente de procedencia del registro.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "parent_code",
+      "type": "string",
+      "description": "Código padre jerárquico (vacío en esta clasificación plana).",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "valid_from",
+      "type": "date",
+      "description": "Fecha de incorporación del código de origen al catálogo.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "valid_to",
+      "type": "date",
+      "description": "Fecha de retiro del código (vacío mientras se mantenga vigente).",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "description": "Descripción y recuento de registros asociados al código de origen.",
+      "constraints": {
+        "required": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "classifications/origen_registro",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  },
+  "odrl_policy_ref": {
+    "path": ".odkn/policy/classifications/origen_registro.odrl.jsonld",
+    "sha256": "888468079461c469415cd570accb6a14eb446961759c054198c49f5b00cdbc7d"
+  }
+}

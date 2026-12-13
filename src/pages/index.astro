@@ -9,7 +9,7 @@ import {
   parseCsv,
 } from "../lib/hemeroteca.js";
 
-const csvPath = path.resolve(process.cwd(), "data", "hemeroteca_completa.csv");
+const csvPath = path.resolve(process.cwd(), "data", "datasets", "hemeroteca_completa.csv");
 const records = normalizeRecords(parseCsv(fs.readFileSync(csvPath, "utf8")));
 const summary = computeSummary(records);
 const timeline = computeTimeline(records);

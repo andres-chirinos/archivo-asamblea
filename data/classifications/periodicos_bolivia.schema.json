@@ -1,0 +1,59 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "code",
+      "type": "string",
+      "description": "Identificador slug único del periódico correspondiente al segmento /webassets/docs/<slug>/.",
+      "constraints": {
+        "required": true,
+        "unique": true,
+        "pattern": "^[a-z0-9-]+$"
+      }
+    },
+    {
+      "name": "label",
+      "type": "string",
+      "description": "Nombre canónico del periódico tal como aparece en la columna Periodico del catálogo.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "parent_code",
+      "type": "string",
+      "description": "Código padre jerárquico (vacío en esta clasificación plana de un nivel).",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "valid_from",
+      "type": "integer",
+      "description": "Primer año calendario con ejemplares registrados para el título en el catálogo.",
+      "constraints": {
+        "required": true,
+        "minimum": 1873,
+        "maximum": 1942
+      }
+    },
+    {
+      "name": "valid_to",
+      "type": "integer",
+      "description": "Último año calendario con ejemplares registrados para el título en el catálogo.",
+      "constraints": {
+        "required": false,
+        "minimum": 1873,
+        "maximum": 1942
+      }
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "description": "Resumen del volumen de ejemplares, disponibilidad en Wayback Machine y distribución por origen.",
+      "constraints": {
+        "required": false
+      }
+    }
+  ]
+}

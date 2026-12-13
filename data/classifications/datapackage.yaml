@@ -1,0 +1,15 @@
+name: archivo-asamblea-clasificaciones
+title: Clasificaciones Controladas de Archivo Asamblea
+resources:
+  - name: periodicos_bolivia
+    path: periodicos_bolivia.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: periodicos_bolivia.schema.json
+  - name: origen_registro
+    path: origen_registro.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8
+    schema: origen_registro.schema.json

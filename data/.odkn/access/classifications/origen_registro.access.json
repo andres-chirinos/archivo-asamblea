@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "classifications/origen_registro",
+  "resources": [
+    {
+      "id": "origen-registro-csv-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "classifications/origen_registro.csv",
+      "contract_ref": "classifications/origen_registro.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 65536
+    }
+  ]
+}

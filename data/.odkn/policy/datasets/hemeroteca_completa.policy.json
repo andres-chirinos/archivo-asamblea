@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/hemeroteca_completa",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  },
+  "odrl_policy_ref": {
+    "path": ".odkn/policy/datasets/hemeroteca_completa.odrl.jsonld",
+    "sha256": "164e924509650cfcb6bc2f695ff76abf420249c16079c133c54ca70eae71f68d"
+  }
+}
