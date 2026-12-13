@@ -1,0 +1,9 @@
+name: archivo-asamblea-hemeroteca
+title: Archivo Asamblea — Catálogo Completo de la Hemeroteca Histórica de Bolivia
+resources:
+  - name: hemeroteca_completa
+    path: hemeroteca_completa.csv
+    format: csv
+    mediatype: text/csv
+    encoding: utf-8-sig
+    schema: hemeroteca_completa.schema.json

@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-13T04:38:22Z",
+  "concept_id": "classifications/origen_registro",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 340,
+        "profiled_at": "2026-12-13T04:38:22Z",
+        "row_count": 2
+      },
+      "target_ref": "classifications/origen_registro.csv",
+      "target_sha256": "81198a952c53d0bccb51d86ad62606e569e2238ab309760f70e64a1407004366"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

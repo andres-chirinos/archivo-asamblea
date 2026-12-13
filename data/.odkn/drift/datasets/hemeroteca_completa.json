@@ -1,0 +1,17 @@
+{
+  "checked_at": "2026-12-13T04:38:22Z",
+  "concept_id": "datasets/hemeroteca_completa",
+  "distributions": [
+    {
+      "observed_profile": {
+        "byte_size": 4736233,
+        "profiled_at": "2026-12-13T04:38:22Z",
+        "row_count": 13958
+      },
+      "target_ref": "datasets/hemeroteca_completa.csv",
+      "target_sha256": "fca510ced423918757c3ad0c44dea75c7813390ff51ab8b702666a7e6c6c95ae"
+    }
+  ],
+  "evidence_class": "observed_attestation",
+  "status": "ok"
+}

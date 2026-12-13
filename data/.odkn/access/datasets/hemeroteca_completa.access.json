@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "datasets/hemeroteca_completa",
+  "resources": [
+    {
+      "id": "hemeroteca-completa-csv-l0",
+      "access_kind": "tabular-descriptor",
+      "distribution_ref": "datasets/hemeroteca_completa.csv",
+      "contract_ref": "datasets/hemeroteca_completa.schema.json",
+      "connector_id": "duckdb-tabular",
+      "max_bytes_hint": 10485760
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "$schema": "https://specs.frictionlessdata.io/schemas/table-schema.json",
+  "fields": [
+    {
+      "name": "Periodico",
+      "type": "string",
+      "description": "Nombre canónico del periódico histórico boliviano (19 títulos controlados).",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "Subtitulo",
+      "type": "string",
+      "description": "Subtítulo o lema editorial registrado en el catálogo de origen, cuando existe.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "Editor",
+      "type": "string",
+      "description": "Director o editor consignado en el registro de origen, cuando existe.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "Anio",
+      "type": "integer",
+      "description": "Valor numérico de año en origen; sobrecargado entre ordinal de volumen (1–13) y año calendario de cuatro dígitos (1905–1942).",
+      "constraints": {
+        "required": true,
+        "minimum": 1,
+        "maximum": 1942
+      }
+    },
+    {
+      "name": "Numero",
+      "type": "integer",
+      "description": "Número de ejemplar dentro de la publicación, cuando está disponible.",
+      "constraints": {
+        "required": false,
+        "minimum": 0
+      }
+    },
+    {
+      "name": "Fecha",
+      "type": "string",
+      "description": "Fecha textual en español tal como figura en la fuente (por ejemplo, 'viernes 24 de Enero, 1873').",
+      "constraints": {
+        "required": false,
+        "pattern": "^[a-záéíóúñ]+ [0-9]{1,2} de [A-Za-z]+, [0-9]{4}$"
+      }
+    },
+    {
+      "name": "Paginas",
+      "type": "integer",
+      "description": "Cantidad de páginas del ejemplar reportada por la Hemeroteca de la Vicepresidencia.",
+      "constraints": {
+        "required": false,
+        "minimum": 1
+      }
+    },
+    {
+      "name": "PDF_URL",
+      "type": "string",
+      "format": "uri",
+      "description": "URL canónica del archivo PDF en hemeroteca.vicepresidencia.gob.bo.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "Thumbnail_URL",
+      "type": "string",
+      "format": "uri",
+      "description": "URL de la miniatura de portada en la Hemeroteca de la Vicepresidencia.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "Wayback_Available",
+      "type": "boolean",
+      "description": "Indica si el PDF cuenta con una captura HTTP 200 preservada en Internet Archive Wayback Machine.",
+      "constraints": {
+        "required": true
+      }
+    },
+    {
+      "name": "Wayback_Timestamp",
+      "type": "string",
+      "description": "Marca temporal UTC de 14 dígitos (YYYYMMDDHHMMSS) de la captura seleccionada en Wayback Machine.",
+      "constraints": {
+        "required": false,
+        "pattern": "^[0-9]{14}$"
+      }
+    },
+    {
+      "name": "Wayback_URL",
+      "type": "string",
+      "format": "uri",
+      "description": "URL de la página de consulta de la captura en Wayback Machine.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "Wayback_PDF_URL",
+      "type": "string",
+      "format": "uri",
+      "description": "URL directa del PDF sin marco (modificador id_) en Wayback Machine.",
+      "constraints": {
+        "required": false
+      }
+    },
+    {
+      "name": "Wayback_MimeType",
+      "type": "string",
+      "description": "Tipo MIME reportado por el índice CDX de Wayback Machine para la captura seleccionada.",
+      "constraints": {
+        "required": false,
+        "enum": [
+          "application/pdf"
+        ]
+      }
+    },
+    {
+      "name": "Origen",
+      "type": "string",
+      "description": "Fuente de ingreso del registro al catálogo ('hemeroteca' o 'wayback').",
+      "constraints": {
+        "required": true,
+        "enum": [
+          "hemeroteca",
+          "wayback"
+        ]
+      }
+    }
+  ]
+}

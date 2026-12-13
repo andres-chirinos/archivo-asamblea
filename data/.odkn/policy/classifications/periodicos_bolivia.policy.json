@@ -1,0 +1,14 @@
+{
+  "schema_version": "0.3",
+  "concept_id": "classifications/periodicos_bolivia",
+  "authoritative": false,
+  "access_tier_hint": "L0",
+  "client_guardrails": {
+    "allow_external_llm_context": true,
+    "has_personal_data": false
+  },
+  "odrl_policy_ref": {
+    "path": ".odkn/policy/classifications/periodicos_bolivia.odrl.jsonld",
+    "sha256": "17a98cc7a2dc7ac3b6a797de31868063e5bf2dc6cc77e5671b47e996746ec898"
+  }
+}
