@@ -143,8 +143,8 @@ test("filterRecords, computePendingByYear, and toCsv work as expected", () => {
   assert.ok(exported.includes("El Diario,https://example.org/el-diario/1922/b.pdf,hemeroteca"));
 });
 
-test("integration: data/hemeroteca_completa.csv summary, timeline, and compact round-trip", () => {
-  const csvPath = path.join(repoRoot, "data", "hemeroteca_completa.csv");
+test("integration: data/datasets/hemeroteca_completa.csv summary, timeline, and compact round-trip", () => {
+  const csvPath = path.join(repoRoot, "data", "datasets", "hemeroteca_completa.csv");
   const records = normalizeRecords(parseCsv(fs.readFileSync(csvPath, "utf8")));
   const summary = computeSummary(records);
   const timeline = computeTimeline(records);

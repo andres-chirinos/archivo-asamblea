@@ -1,4 +1,4 @@
-"""Look up and complement PDFs from data/hemeroteca_completa.csv via the Wayback Machine CDX API."""
+"""Look up and complement PDFs from data/datasets/hemeroteca_completa.csv via the Wayback Machine CDX API."""
 
 from __future__ import annotations
 
@@ -548,8 +548,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument(
         "--csv",
         type=Path,
-        default=Path("data/hemeroteca_completa.csv"),
-        help="Path to CSV file (default: data/hemeroteca_completa.csv)",
+        default=Path("data/datasets/hemeroteca_completa.csv"),
+        help="Path to CSV file (default: data/datasets/hemeroteca_completa.csv)",
     )
     parser.add_argument(
         "--limit",
